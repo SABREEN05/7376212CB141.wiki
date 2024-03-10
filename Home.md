@@ -42,4 +42,5 @@ docker images
 
 cd .\http-server\
 
-docker build -t /hello_go_http
+docker build -t 7376212cb141 .
+
