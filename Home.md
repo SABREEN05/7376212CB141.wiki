@@ -20,6 +20,16 @@ Open new terminal and type (go run your file name) in the command prompt
 
 ![Screenshot 2024-03-10 114557](https://github.com/SABREEN05/7376212CB141/assets/131236282/fc789701-ae97-4c20-8894-23cc31c99312)
 
+#How to Create a module & Call your code from another module.
+
+Create a module -- Write a small module with functions you can call from another module.
+[Call your code from another module](https://go.dev/doc/tutorial/call-module-code.html) -- Import and use your new module.
+[Return and handle an error](https://go.dev/doc/tutorial/handle-errors.html) -- Add simple error handling.
+[Return a random greeting](https://go.dev/doc/tutorial/random-greeting.html) -- Handle data in slices (Go's dynamically-sized arrays).
+[Return greetings for multiple people](https://go.dev/doc/tutorial/greetings-multiple-people.html) -- Store key/value pairs in a map.
+[Add a test](https://go.dev/doc/tutorial/add-a-test.html) -- Use Go's built-in unit testing features to test your code.
+[Compile and install the application](https://go.dev/doc/tutorial/compile-install.html) -- Compile and install your code locally.
+
 # Create build stage based on buster image
 FROM golang:1.16-buster AS builder
 # Create working directory under /app
